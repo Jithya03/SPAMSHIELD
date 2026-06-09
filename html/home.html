@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spam Shield - Homepage</title>
+    <link rel="stylesheet" href="../styles/home.css">
+    
+</head>
+<body>
+
+    <!-- Header Section -->
+    <div class="header">
+        <img src="../images/logo.jpg" alt="SPAM SHIELD"> <!-- Replace with your logo image -->
+        <h1>Spam Shield</h1>
+    </div>
+
+    <!-- Main Content Section -->
+    <div class="content">
+        <h2>Welcome to Spam Shield</h2>
+        <p>
+            Spam Shield is your trusted solution for protecting your digital space. We provide cutting-edge security and privacy protection for all your online activities.
+        </p>
+        <p>
+            To continue, please make sure you read and understand our <a href="terms_and_conditions.html" target="_blank" style="color: #007BFF; text-decoration: none;">Terms and Conditions</a>.
+        </p>
+        <button class="next-btn">Next</button> <!-- Replace next_page.html with the target page -->
+    </div>
+
+
+    <script>
+        document.querySelector('.next-btn').addEventListener('click', function() {
+            window.location.href = '../html/login.php'; // Replace next_page.html with the target page
+        });
+    </script>
+</body>
+</html>
+
+
